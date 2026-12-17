@@ -1,6 +1,6 @@
 cask "snappy-app" do
-  version "1.4.0"
-  sha256 "64f307d1400c369d271d9f6f73178ded922af37e88896a1dc23451ac497823db"
+  version "1.5.0"
+  sha256 "ad97fc6a3df08bf5cef8548e4c8927f2567f4214f3fb4e52e02abfaa8bf58cb5"
 
   url "https://github.com/beqaabu/Snappy/releases/download/v#{version}/Snappy-#{version}.zip"
   name "Snappy"
